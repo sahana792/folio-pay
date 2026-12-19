@@ -2,6 +2,8 @@
 
 Folio Pay is a frontend payment gateway demo built with React, TypeScript, Vite, Zustand, and CSS. The gateway runs in the browser and simulates payment outcomes without making a charge.
 
+[Live demo](https://sahana792.github.io/folio-pay/) · [Source repository](https://github.com/sahana792/folio-pay)
+
 ## Run locally
 
 Use Node.js 22.12 or newer.
@@ -39,6 +41,8 @@ npm run preview
 Vitest covers field validation, card formatting, gateway probabilities at their thresholds, simulated latencies, abort handling, duplicate protection, retry limits, UUID reuse, and history persistence.
 
 ## Deployment
+
+The live demo uses GitHub Pages and serves the production build from the `gh-pages` branch.
 
 Build with `npm run build` and publish the contents of `dist/` over HTTPS. On Vercel or Netlify, import the repository as a Vite project with build command `npm run build` and output directory `dist`. On Render, use a Static Site with build command `npm ci && npm run build` and publish directory `dist`. The app uses `crypto.randomUUID()`, which is available in secure contexts such as HTTPS and localhost. It requires no environment variables or backend.
 
