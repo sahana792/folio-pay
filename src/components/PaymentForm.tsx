@@ -64,8 +64,8 @@ export function PaymentForm({ form, brand, heading, onPay }: PaymentFormProps) {
                 onBlur={() => touch('currency')}
                 aria-invalid={currencyError ? true : undefined}
                 aria-describedby={currencyError ? 'currency-error' : undefined}>
-                <option value="INR">INR · Indian Rupee</option>
-                <option value="USD">USD · US Dollar</option>
+                <option value="INR">INR · Rupee</option>
+                <option value="USD">USD · Dollar</option>
               </select>
               <ChevronDown size={17} aria-hidden="true" />
             </div>
